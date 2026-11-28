@@ -25,12 +25,13 @@ recording → transcription → translation → synthesis → analysis → final
 
 ## Corpus {#corpus}
 
-The corpus centers **elder women’s voices** across North America, East Asia, Africa, and South Asia, with South America as a possible addition. The regional spread brings different languages and settings of knowledge transfer into the exhibition. Recordings are chosen with the language expertise and community relationships needed to interpret them.
+The corpus centers **elder women’s voices** across North America, East Asia, Oceania, Africa, and South Asia, with South America as a possible addition. The regional spread brings different languages and settings of knowledge transfer into the exhibition. Recordings are chosen with the language expertise and community relationships needed to interpret them.
 
 | Region | Country / language | Rationale and starting material |
 | --- | --- | --- |
 | North America | USA · English | An [English family-recording case](https://archive.org/details/GrandmaGabryschLifeStory) has already been worked through, and the team can interpret the language directly. This makes English an accessible starting point; U.S. material is the proposed North American contribution. |
 | East Asia | Japan · Japanese | TBC but Lindsey would love to include. Recordings of elder women’s memories, practices, and exchanges still need sourcing (could target indigenous communities in Hokkaido [Ainu] and Okinawa). |
+| Oceania | Australia · Aboriginal and Indigenous English | Lindsey has a colleague working with communities in Australia who may be able to help locate recordings https://www.tandfonline.com/doi/full/10.1080/07268602.2024.2380661. This would add Aboriginal and Indigenous varieties of English, with elder women’s voices selected with the communities. Materials to confirm. |
 | Africa | Zimbabwe · ChiTonga, as a candidate | [Zubo Trust’s women-led recording project](https://archive.org/details/Manjolo_Women_recordings_63) offers accounts gathered by women from their mothers, grandmothers, and community elders. This provides a possible starting point for African-language material and knowledge shared among women. |
 | South Asia | India · language to confirm | The [Ulhasnagar oral histories](https://commons.wikimedia.org/wiki/File:63_Rama_Haresh_Makhija_Shares_Her_Memories_of_Barrack_Life_in_Ulhasnagar.ogg) offer women’s accounts of family life and resettlement, adding contexts in which knowledge is carried through migration. The selected excerpt’s language needs confirmation. |
 | South America | Possible addition · country and language to select with partners | Extend the regional spread through elder women’s accounts chosen with local collaborators. The community, language, and recordings are still open choices. |
