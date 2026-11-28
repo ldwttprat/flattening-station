@@ -1,0 +1,14 @@
+title: The Flattening Station
+description: An experiment sketch for the Slow Loop at the Data Care Festival 2027
+url: https://ldwttprat.github.io
+baseurl: /flattening-station
+repository: ldwttprat/flattening-station
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: [apos, apos, quot, quot]
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
