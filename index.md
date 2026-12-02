@@ -7,7 +7,7 @@ byline: '[Hildreth England](https://www.linkedin.com/in/hildrethengland/) and [L
 ## What and who is lost when the loop speeds up? {#context}
 
 <div class="opening-layout">
-<p>A grandmother teaching a hand to knead dough passes on timing, pressure, correction, and presence. The Slow Loop begins with knowledge learned through time, senses, and relationship. The Flattening Station follows what happens as recorded voices pass through transcription, translation, synthesis, and analysis. Key questions: Who and what gets included or excluded? How do the absences affect and "haunt" the account that circulates?</p>
+<p>A grandmother teaching a hand to knead dough passes on timing, pressure, correction, and presence. <strong><a href="https://docs.google.com/document/d/1fYX4Rw9vjRTRbdEZAi4nXYFDngmY8Ym8Q89xy5L0jFk/edit">The Slow Loop</a></strong> is a meditation on knowledge learned through time, senses, and relationship. <em>The Flattening Station</em> is an experiment to track what happens as recorded voices pass through transcription, translation, synthesis, and analysis. Key questions: Who and what gets included or excluded? How do the absences affect and "haunt" the account that circulates?</p>
 <figure class="archive-image">
   <img src="{{ '/assets/ruth-newman-breadmaking.jpg' | relative_url }}" width="2560" height="1711" alt="Ruth Newman works dough at her kitchen table while an interviewer holds a microphone beside her; a reel-to-reel recorder sits in the foreground.">
   <figcaption>Ruth Newman, Galax, Virginia, 1978.<br><a href="https://www.loc.gov/item/afc1982009_20414_14/">Library of Congress</a>.
