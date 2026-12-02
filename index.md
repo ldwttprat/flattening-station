@@ -1,13 +1,20 @@
 ---
 layout: default
 title: The Flattening Station
-byline: Hildreth England and Lindsey DeWitt Prat, Inclusive AI Lab, Utrecht University,
-  Data Care Festival 2027
+byline: '[Hildreth England](https://www.linkedin.com/in/hildrethengland/) and [Lindsey DeWitt Prat](https://www.linkedin.com/in/ldprat-phd/), [Inclusive AI Lab](https://inclusiveailab.org/), Utrecht University, Data Care Festival 2027'
 ---
 
 ## What and who is lost when the loop speeds up? {#context}
 
-A grandmother teaching a hand to knead dough passes on timing, pressure, correction, and presence. The Slow Loop begins with knowledge learned through time, senses, and relationship. The Flattening Station follows what happens as recorded voices pass through transcription, translation, synthesis, and analysis. Key questions: Who and what gets included or excluded? How do the absences affect and "haunt" the account that circulates?
+<div class="opening-layout">
+<p>A grandmother teaching a hand to knead dough passes on timing, pressure, correction, and presence. The Slow Loop begins with knowledge learned through time, senses, and relationship. The Flattening Station follows what happens as recorded voices pass through transcription, translation, synthesis, and analysis. Key questions: Who and what gets included or excluded? How do the absences affect and "haunt" the account that circulates?</p>
+<figure class="archive-image">
+  <img src="{{ '/assets/ruth-newman-cutout.png' | relative_url }}" width="1534" height="1025" alt="Cutout of Ruth Newman working dough, an interviewer holding a microphone, and the tabletop with a reel-to-reel recorder.">
+  <figcaption>Ruth Newman, Galax, Virginia, 1978.<br><a href="https://www.loc.gov/item/afc1982009_20414_14/">Library of Congress</a> · background removed with AI.
+    <details><summary>Image credit</summary>Geraldine Niva Johnson and Lyntha Scott Eiler. Blue Ridge Parkway Folklife Project, American Folklife Center. An archival illustration, separate from the proposed corpus. <a href="{{ '/assets/ruth-newman-breadmaking.jpg' | relative_url }}">View the original photograph.</a></details>
+  </figcaption>
+</figure>
+</div>
 
 ## The experiment {#roadmap}
 
@@ -22,6 +29,17 @@ recording → transcription → translation → synthesis → analysis → final
 | Translation | Human translation alongside LLM translation, and machine translation (MT), all aiming to balance naturalness and accuracy |
 | Synthesis | Human summaries alongside summaries from open and closed LLMs, all given the same instructions |
 | Analysis | Human interpretations (individual and collective) alongside LLM interpretations (open and closed), all addressing the same research question |
+
+### One recording, branching accounts
+
+Each transcript can become the starting point for several translations; each translation can lead to different summaries and interpretations. Follow the connections to see which version each account came from.
+
+<figure class="branching-figure">
+  <div class="branching-scroll" tabindex="0" role="region" aria-label="Branching diagram; scroll horizontally on smaller screens">
+    <img class="branching-diagram" src="{{ '/assets/branching-accounts.svg' | relative_url }}" width="1160" height="590" alt="One recording branches into a human-checked transcript and four tool transcripts. One transcript is expanded into human, LLM, and machine translations. One translation branches into human, open LLM, and closed LLM summaries. One summary branches into individual and collective human interpretations and open and closed LLM interpretations, each with its own final account. Small forks mark other branches that can continue in the same way.">
+  </div>
+  <figcaption>One branch is expanded at each stage to keep the tree readable. Small forks mark further possible branches. Translation applies where needed. This is an illustration of the comparisons above; the paths to test are still to be selected.</figcaption>
+</figure>
 
 ## Corpus {#corpus}
 

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="590" viewBox="0 0 1160 590" role="img" aria-labelledby="title desc">
+<title id="title">One recording, branching accounts</title>
+<desc id="desc">The comparison tree opens one branch at each stage. Other branches can continue in the same way. These are possible paths, not experimental results.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L8 4L0 8" fill="none" stroke="#333"/></marker></defs>
+<style>text{font-family:"IBM Plex Mono",Menlo,Consolas,monospace;fill:#111;font-size:13px}.heading{font-size:14px;font-weight:600}.note{font-size:11px;fill:#555}.edge{fill:none;stroke:#555;stroke-width:1.2;marker-end:url(#arrow)}.fork{fill:none;stroke:#777;stroke-width:1;stroke-dasharray:3 3}.box{fill:white;stroke:#111;stroke-width:1.2}</style>
+<text class="heading" x="12" y="28">Recording</text>
+<text class="heading" x="202" y="28">Transcription</text>
+<text class="heading" x="402" y="28">Translation</text>
+<text class="heading" x="602" y="28">Synthesis</text>
+<text class="heading" x="802" y="28">Analysis</text>
+<text class="heading" x="1002" y="28">Final output</text>
+<text class="note" x="402" y="49">where needed</text>
+<text class="note" x="602" y="49">same instructions</text>
+<text class="note" x="802" y="49">same question</text>
+<path class="edge" d="M158 295H180.0V125H199"/>
+<path class="edge" d="M158 295H180.0V225H199"/>
+<path class="edge" d="M158 295H180.0V325H199"/>
+<path class="edge" d="M158 295H180.0V425H199"/>
+<path class="edge" d="M158 295H180.0V525H199"/>
+<path class="edge" d="M348 225H375.0V165H399"/>
+<path class="edge" d="M348 225H375.0V265H399"/>
+<path class="edge" d="M348 225H375.0V365H399"/>
+<path class="edge" d="M548 265H575.0V165H599"/>
+<path class="edge" d="M548 265H575.0V265H599"/>
+<path class="edge" d="M548 265H575.0V365H599"/>
+<path class="edge" d="M748 265H775.0V125H799"/>
+<path class="edge" d="M748 265H775.0V225H799"/>
+<path class="edge" d="M748 265H775.0V325H799"/>
+<path class="edge" d="M748 265H775.0V425H799"/>
+<path class="edge" d="M948 125H999"/>
+<path class="edge" d="M948 225H999"/>
+<path class="edge" d="M948 325H999"/>
+<path class="edge" d="M948 425H999"/>
+<path class="fork" d="M348 125h10m0 0l14 -12m-14 12l14 12"/>
+<path class="fork" d="M348 325h10m0 0l14 -12m-14 12l14 12"/>
+<path class="fork" d="M348 425h10m0 0l14 -12m-14 12l14 12"/>
+<path class="fork" d="M348 525h10m0 0l14 -12m-14 12l14 12"/>
+<path class="fork" d="M548 165h10m0 0l14 -12m-14 12l14 12"/>
+<path class="fork" d="M548 365h10m0 0l14 -12m-14 12l14 12"/>
+<path class="fork" d="M748 165h10m0 0l14 -12m-14 12l14 12"/>
+<path class="fork" d="M748 365h10m0 0l14 -12m-14 12l14 12"/>
+<rect class="box" x="12" y="264.0" width="146" height="62" rx="2"/>
+<text x="85.0" y="291" text-anchor="middle">One voice</text>
+<text x="85.0" y="310" text-anchor="middle">one recording</text>
+<rect class="box" x="202" y="94.0" width="146" height="62" rx="2"/>
+<text x="275.0" y="121" text-anchor="middle">Human-checked</text>
+<text x="275.0" y="140" text-anchor="middle">transcript</text>
+<rect class="box" x="202" y="194.0" width="146" height="62" rx="2"/>
+<text x="275.0" y="221" text-anchor="middle">Speech-to-text</text>
+<text x="275.0" y="240" text-anchor="middle">tool A</text>
+<rect class="box" x="202" y="294.0" width="146" height="62" rx="2"/>
+<text x="275.0" y="321" text-anchor="middle">Speech-to-text</text>
+<text x="275.0" y="340" text-anchor="middle">tool B</text>
+<rect class="box" x="202" y="394.0" width="146" height="62" rx="2"/>
+<text x="275.0" y="421" text-anchor="middle">Audio LLM</text>
+<text x="275.0" y="440" text-anchor="middle">open weights</text>
+<rect class="box" x="202" y="494.0" width="146" height="62" rx="2"/>
+<text x="275.0" y="521" text-anchor="middle">Audio LLM</text>
+<text x="275.0" y="540" text-anchor="middle">closed</text>
+<rect class="box" x="402" y="134.0" width="146" height="62" rx="2"/>
+<text x="475.0" y="161" text-anchor="middle">Human</text>
+<text x="475.0" y="180" text-anchor="middle">translation</text>
+<rect class="box" x="402" y="234.0" width="146" height="62" rx="2"/>
+<text x="475.0" y="261" text-anchor="middle">LLM</text>
+<text x="475.0" y="280" text-anchor="middle">translation</text>
+<rect class="box" x="402" y="334.0" width="146" height="62" rx="2"/>
+<text x="475.0" y="361" text-anchor="middle">Machine</text>
+<text x="475.0" y="380" text-anchor="middle">translation</text>
+<rect class="box" x="602" y="134.0" width="146" height="62" rx="2"/>
+<text x="675.0" y="161" text-anchor="middle">Human</text>
+<text x="675.0" y="180" text-anchor="middle">summary</text>
+<rect class="box" x="602" y="234.0" width="146" height="62" rx="2"/>
+<text x="675.0" y="261" text-anchor="middle">Open LLM</text>
+<text x="675.0" y="280" text-anchor="middle">summary</text>
+<rect class="box" x="602" y="334.0" width="146" height="62" rx="2"/>
+<text x="675.0" y="361" text-anchor="middle">Closed LLM</text>
+<text x="675.0" y="380" text-anchor="middle">summary</text>
+<rect class="box" x="802" y="94.0" width="146" height="62" rx="2"/>
+<text x="875.0" y="121" text-anchor="middle">Human</text>
+<text x="875.0" y="140" text-anchor="middle">individual</text>
+<rect class="box" x="802" y="194.0" width="146" height="62" rx="2"/>
+<text x="875.0" y="221" text-anchor="middle">Human</text>
+<text x="875.0" y="240" text-anchor="middle">collective</text>
+<rect class="box" x="802" y="294.0" width="146" height="62" rx="2"/>
+<text x="875.0" y="321" text-anchor="middle">Open LLM</text>
+<text x="875.0" y="340" text-anchor="middle">interpretation</text>
+<rect class="box" x="802" y="394.0" width="146" height="62" rx="2"/>
+<text x="875.0" y="421" text-anchor="middle">Closed LLM</text>
+<text x="875.0" y="440" text-anchor="middle">interpretation</text>
+<path class="box" d="M1002 94.0h133l13 13v49H1002zM1135 94.0v13h13"/>
+<text x="1075.0" y="121" text-anchor="middle">Final</text>
+<text x="1075.0" y="140" text-anchor="middle">account</text>
+<path class="box" d="M1002 194.0h133l13 13v49H1002zM1135 194.0v13h13"/>
+<text x="1075.0" y="221" text-anchor="middle">Final</text>
+<text x="1075.0" y="240" text-anchor="middle">account</text>
+<path class="box" d="M1002 294.0h133l13 13v49H1002zM1135 294.0v13h13"/>
+<text x="1075.0" y="321" text-anchor="middle">Final</text>
+<text x="1075.0" y="340" text-anchor="middle">account</text>
+<path class="box" d="M1002 394.0h133l13 13v49H1002zM1135 394.0v13h13"/>
+<text x="1075.0" y="421" text-anchor="middle">Final</text>
+<text x="1075.0" y="440" text-anchor="middle">account</text>
+<text class="note" x="202" y="580">Each version can branch again. The small forks stand for paths not expanded here.</text></svg>

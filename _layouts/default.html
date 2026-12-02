@@ -11,7 +11,7 @@
   <main>
     <header>
       <h1>{{ page.title | escape }}</h1>
-      <p class="byline">{{ page.byline | escape }}</p>
+      <div class="byline">{{ page.byline | markdownify }}</div>
     </header>
     {{ content }}
   </main>
