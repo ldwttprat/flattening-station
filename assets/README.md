@@ -12,6 +12,8 @@
 
 ## Cutout treatment
 
+Superseded in the same session: Lindsey preferred the smaller right-hand placement with the full original photograph. The public page now displays the unmodified JPEG at full opacity, with only archival credit. The generated PNG is retained as an unused alternative.
+
 At Lindsey’s request on December 2, the kitchen background was removed using the built-in image-generation/editing tool. The page labels the AI edit, links the original, and applies reduced opacity and a CSS fade at the lower edge. The PNG has real alpha transparency. No API/CLI fallback was used.
 
 Final prompt:

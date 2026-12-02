@@ -9,8 +9,8 @@ byline: '[Hildreth England](https://www.linkedin.com/in/hildrethengland/) and [L
 <div class="opening-layout">
 <p>A grandmother teaching a hand to knead dough passes on timing, pressure, correction, and presence. The Slow Loop begins with knowledge learned through time, senses, and relationship. The Flattening Station follows what happens as recorded voices pass through transcription, translation, synthesis, and analysis. Key questions: Who and what gets included or excluded? How do the absences affect and "haunt" the account that circulates?</p>
 <figure class="archive-image">
-  <img src="{{ '/assets/ruth-newman-cutout.png' | relative_url }}" width="1534" height="1025" alt="Cutout of Ruth Newman working dough, an interviewer holding a microphone, and the tabletop with a reel-to-reel recorder.">
-  <figcaption>Ruth Newman, Galax, Virginia, 1978.<br><a href="https://www.loc.gov/item/afc1982009_20414_14/">Library of Congress</a> · background removed with AI.
+  <img src="{{ '/assets/ruth-newman-breadmaking.jpg' | relative_url }}" width="2560" height="1711" alt="Ruth Newman works dough at her kitchen table while an interviewer holds a microphone beside her; a reel-to-reel recorder sits in the foreground.">
+  <figcaption>Ruth Newman, Galax, Virginia, 1978.<br><a href="https://www.loc.gov/item/afc1982009_20414_14/">Library of Congress</a>.
     <details><summary>Image credit</summary>Geraldine Niva Johnson and Lyntha Scott Eiler. Blue Ridge Parkway Folklife Project, American Folklife Center. An archival illustration, separate from the proposed corpus. <a href="{{ '/assets/ruth-newman-breadmaking.jpg' | relative_url }}">View the original photograph.</a></details>
   </figcaption>
 </figure>

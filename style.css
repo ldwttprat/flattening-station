@@ -37,7 +37,7 @@ blockquote{margin:10px 0 16px;padding-left:18px;border-left:2px solid #111}
 .byline p{margin:0}
 .opening-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:center}
 .archive-image{margin:0}
-.archive-image img{display:block;width:100%;height:auto;opacity:.78;mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
+.archive-image img{display:block;width:100%;height:auto}
 .archive-image figcaption{font-size:.65rem;color:#555;margin-top:0}
 .archive-image summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;margin-top:5px}
 .archive-image summary:focus-visible{outline:2px solid #111;outline-offset:3px}
